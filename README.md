@@ -1,5 +1,9 @@
 # SP2 Spotlight
 
+> ℹ️ **Personal project / 个人兴趣项目**
+> This is a personal hobby project. Updates are very unlikely — it is provided as-is, with no maintenance commitment.
+> 这是个人兴趣项目，后续极大概率不会提供更新，按现状提供，不承诺维护。
+
 > ⚠️ **AI-Generated Content Notice / AI 生成内容标识**
 > This project (code, in-game text, and documentation) was produced with the assistance of an AI.
 > 本项目（代码、游戏内文本与文档）由 AI 辅助生成。
@@ -68,4 +72,4 @@ Output: `D:\SP2-Spotlight\dist\SP2Spotlight.dll` → `…\SimplePlanes 2\BepInEx
 
 ## License / 许可
 
-[MIT](LICENSE). Provided as-is; back up your craft files before editing.
+[MIT](LICENSE). Provided as-is; back up your craft files before editing. Personal hobby project — updates are very unlikely.
