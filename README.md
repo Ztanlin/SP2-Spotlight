@@ -70,6 +70,14 @@ powershell -NoProfile -ExecutionPolicy Bypass -File D:\SP2-Spotlight\build.ps1 -
 
 Output: `D:\SP2-Spotlight\dist\SP2Spotlight.dll` → `…\SimplePlanes 2\BepInEx\plugins\`.
 
+## Disclaimer / 免责声明
+
+- **Not official.** This is a third-party, fan-made mod. It is not affiliated with, endorsed by, or connected to the developer/publisher of *SimplePlanes 2* in any way. 这是非官方、粉丝自制的第三方模组，与《简单飞机 2》开发者/发行方无任何关联或背书。
+- **BepInEx injection.** The mod works by injecting code into the game at runtime through BepInEx; it does not modify any game files on disk. 本模组通过 BepInEx 在运行时向游戏注入代码，不修改磁盘上的任何游戏文件。
+- **No game content redistributed.** This repository contains only the mod's own source code and the compiled plugin DLL. It does not include, bundle, or redistribute any game assets, files, or the game itself. 本仓库只包含模组自身的源码与编译出的插件 DLL，不含、不打包、不分发任何游戏资源、文件或游戏本体。
+- **Use at your own risk.** The mod is provided as-is with no warranty, may break after game updates, and may cause craft files to reference parts that peers without this mod do not have. Back up your craft files before editing. 按现状提供、不保证可用，游戏更新后可能失效；未装此模组的联机方会把这两个零件视为缺失零件，编辑前请备份存档。
+- **Personal project, no maintenance.** Updates are very unlikely. 个人兴趣项目，后续极大概率不更新。
+
 ## License / 许可
 
 [MIT](LICENSE). Provided as-is; back up your craft files before editing. Personal hobby project — updates are very unlikely.
