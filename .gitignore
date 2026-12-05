@@ -1,0 +1,17 @@
+# Build output
+/dist/
+
+# Local working files (decompiled game assemblies, notes, backups, tooling)
+/_archive/
+/_notes/
+/_recover/
+/_ref/
+/_tools/
+
+# Chinese handover note (internal only)
+/交接单.md
+
+# Editor / OS
+*.user
+.DS_Store
+Thumbs.db
